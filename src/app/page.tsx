@@ -1,35 +1,18 @@
 import Hero from "@/components/Hero";
+import ImageList from "@/components/ImageList";
 import Intro from "@/components/Intro";
 import Navbar from "@/components/NavBar";
+import Services from "@/components/Services";
 import { StatsGrid } from "@/components/StatsGrid";
 
 export default function Home() {
   return (
     <>
-      <div className="flex flex-col items-center bg-white">
+      <div className="flex flex-col items-center bg-white overflow-x-hidden">
         <Navbar />
         <Hero />
         <Intro />
-        <div className="flex items-center gap-8">
-          {[
-            "/ticker-image/variant1.jpg",
-            "/ticker-image/variant2.jpg",
-            "/ticker-image/variant3.jpg",
-            "/ticker-image/variant4.jpg",
-            "/ticker-image/variant5.png",
-          ].map((src, i) => (
-            <div
-              key={i}
-              className="w-[400px] h-[500px] shrink-0 overflow-hidden"
-            >
-              <img
-                src={src}
-                alt={`image-${i + 1}`}
-                className="w-full h-full object-cover"
-              />
-            </div>
-          ))}
-        </div>
+        <ImageList />
 
         <StatsGrid
           className="items-start"
@@ -59,6 +42,8 @@ export default function Home() {
             },
           ]}
         />
+
+        <Services />
       </div>
     </>
   );
