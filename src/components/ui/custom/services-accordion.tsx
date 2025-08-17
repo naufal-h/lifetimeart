@@ -23,7 +23,7 @@ export function ServicesAccordion({ items }: ServicesAccordionProps) {
     <Accordion
       type="single"
       collapsible
-      className="flex max-w-[42.5rem] min-w-[18.125rem] flex-col items-start flex-[1_0_0]"
+      className="w-full"
       defaultValue="item-1"
     >
       {items.map((item, index) => (
@@ -35,7 +35,7 @@ export function ServicesAccordion({ items }: ServicesAccordionProps) {
           <AccordionPrimitive.Header className="flex">
             <AccordionPrimitive.Trigger
               data-slot="accordion-trigger"
-              className="focus-visible:border-ring focus-visible:ring-ring/50 flex flex-1 items-start justify-between gap-4 rounded-md py-4 text-left text-sm font-medium transition-all outline-none focus-visible:ring-[3px] disabled:pointer-events-none disabled:opacity-50 [&[data-state=open]>svg]:rotate-45"
+              className="hover:text-gray-600 transition-colors duration-200"
             >
               <span className="flex items-center gap-4">
                 <img
